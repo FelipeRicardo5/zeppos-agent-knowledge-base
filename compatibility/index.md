@@ -84,6 +84,15 @@ Reached by 14 of 29 devices with a stated level — highest first: Amazfit Balan
 
 - `@zos/ui` — 1 symbols ([zos-ui.md](zos-ui.md))
 
+## API_LEVEL 5
+
+**No device in the device list reaches this level.**
+
+- `@zos/crypto` — 1 symbols ([zos-crypto.md](zos-crypto.md))
+- `@zos/device` — 1 symbols ([zos-device.md](zos-device.md))
+- `@zos/ui` — 1 symbols ([zos-ui.md](zos-ui.md))
+- `@zos/utils` — 4 symbols ([zos-utils.md](zos-utils.md))
+
 ## No stated API_LEVEL
 
 Symbols no source states a minimum for. Absence means *not stated*, not *any* level.
@@ -107,7 +116,7 @@ Symbols no source states a minimum for. Absence means *not stated*, not *any* le
 - `hmSensor` — 3 symbols ([hmSensor.md](hmSensor.md))
 - `hmSensor.id` — 18 symbols ([hmSensor.id.md](hmSensor.id.md))
 - `hmSetting` — 19 symbols ([hmSetting.md](hmSetting.md))
-- `hmUI` — 12 symbols ([hmUI.md](hmUI.md))
+- `hmUI` — 13 symbols ([hmUI.md](hmUI.md))
 - `hmUI.widget` — 22 symbols ([hmUI.widget.md](hmUI.widget.md))
 - `image-convert` — 1 symbols ([image-convert.md](image-convert.md))
 - `messaging` — 2 symbols ([messaging.md](messaging.md))

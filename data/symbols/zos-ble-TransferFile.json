@@ -19,7 +19,7 @@
               "props": [
                 {
                   "name": "getNextFile",
-                  "type": "() =&#62; FileObject",
+                  "type": "() =&#62; FileObject&#124;undefined",
                   "description": "Return FileObject to receive the file object",
                   "apiLevel": 3
                 },
@@ -94,7 +94,7 @@
                   "apiLevel": 3
                 },
                 {
-                  "name": "date",
+                  "name": "data",
                   "type": "ChangeEventData",
                   "description": "Event data object, see ChangeEventData for type",
                   "apiLevel": 3
@@ -128,7 +128,7 @@
                   "apiLevel": 3
                 },
                 {
-                  "name": "date",
+                  "name": "data",
                   "type": "ProgressEventData",
                   "description": "Event data object, see ProgressEventData for type",
                   "apiLevel": 3
@@ -268,7 +268,7 @@
       "source": "docs-reference",
       "confidence": "OFFICIAL",
       "originalPath": "zeppos-docs/docs/reference/device-app-api/newAPI/transfer-file/TransferFile.mdx",
-      "extractedAt": "2026-09-22"
+      "extractedAt": "2026-12-14"
     }
   ]
 }

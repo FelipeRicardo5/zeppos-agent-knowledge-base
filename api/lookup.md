@@ -6,7 +6,7 @@ function, a property set on a widget. Every other index in this base is
 keyed by module, `API_LEVEL` or runtime — by where a thing sits rather than
 by what it is called.
 
-**1371 names**, 2678 entries: 406 enum values, 257 members, 1501 properties, 514 symbols. 492 names have more than one owner.
+**1393 names**, 2748 entries: 450 enum values, 257 members, 1519 properties, 522 symbols. 519 names have more than one owner.
 
 **A name with several owners is not a duplicate.** 12 sensors document a
 `getCurrent` and they return 12 different shapes; `CENTER_H` belongs to
@@ -48,6 +48,7 @@ answer, since it is a position prop on every widget.
 | `ALARM` | enum value | `@zos/sensor.Buzzer.getSourceType -> Type` | device-app | >= 3.6 | [zos-sensor](zos-sensor.md#zossensorbuzzer) |
 | `ALARM` | property | `@zos/sensor.SystemSounds.getSourceType -> Type.ALARM` | device-app | >= 3.6 | [zos-sensor](zos-sensor.md#zossensorsystemsounds) |
 | `ALARM_CLOCK` | enum value | `data_type.ALARM_CLOCK` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `ALARM_CLOCK` | enum value | `edit_type.ALARM_CLOCK` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `alg` | symbol | `@zos/crypto.alg` | device-app | not stated | [zos-crypto](zos-crypto.md#zoscryptoalg) |
 | `align` | symbol | `@zos/ui.align` | device-app, workout-extension | not stated | [zos-ui](zos-ui.md#zosuialign) |
 | `align` | symbol | `hmUI.align` | watchface | not stated | [hmUI](hmUI.md#hmuialign) |
@@ -68,8 +69,10 @@ answer, since it is a position prop on every widget.
 | `ALPHA` | enum value | `prop.ALPHA` | device-app, workout-extension | not stated | [zos-ui](zos-ui.md#zosuiprop) |
 | `alt` | property | `ui.Image -> Props.alt` | settings | not stated | [ui](ui.md#uiimage) |
 | `ALTIMETER` | enum value | `data_type.ALTIMETER` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `ALTIMETER` | enum value | `edit_type.ALTIMETER` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `altitude` | enum value | `@zos/app-access.getSportData -> SportType` | device-app | >= 3.6 | [zos-app-access](zos-app-access.md#zosapp-accessgetsportdata) |
 | `ALTITUDE` | enum value | `data_type.ALTITUDE` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `ALTITUDE` | enum value | `edit_type.ALTITUDE` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `angle` | property | `@zos/ui.FILL_RECT -> Param.angle` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuifill_rect) |
 | `angle` | property | `@zos/ui.IMG -> Param.angle` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiimg) |
 | `angle` | property | `@zos/ui.STROKE_RECT -> Param.angle` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuistroke_rect) |
@@ -130,6 +133,7 @@ answer, since it is a position prop on every widget.
 | `app` | property | `hmSetting.getDiskInfo -> diskInfo.app` | watchface | not stated | [hmSetting](hmSetting.md#hmsettinggetdiskinfo) |
 | `App` | symbol | `@zos/global.App` | device-app | >= 2 | [zos-global](zos-global.md#zosglobalapp) |
 | `APP` | enum value | `screen_type.APP` | watchface | not stated | [hmSetting](hmSetting.md#hmsettingscreen_type) |
+| `APP_PAI` | enum value | `edit_type.APP_PAI` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `appid` | property | `@zos/alarm.set -> Option.appid` | device-app | >= 3 | [zos-alarm](zos-alarm.md#zosalarmset) |
 | `appid` | property | `@zos/app.getPerformance -> AppMemory.appid` | device-app | >= 4 | [zos-app](zos-app.md#zosappgetperformance) |
 | `appid` | property | `@zos/app.getPerformance -> LeakingMemory.appid` | device-app | >= 4 | [zos-app](zos-app.md#zosappgetperformance) |
@@ -143,6 +147,7 @@ answer, since it is a position prop on every widget.
 | `AppService` | symbol | `@zos/global.AppService` | device-app | >= 3 | [zos-global](zos-global.md#zosglobalappservice) |
 | `AppWidget` | symbol | `@zos/global.AppWidget` | device-app | >= 2 | [zos-global](zos-global.md#zosglobalappwidget) |
 | `AQI` | enum value | `data_type.AQI` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `AQI` | enum value | `edit_type.AQI` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `ARC` | symbol | `@zos/ui.ARC` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiarc) |
 | `ARC` | enum value | `widget.ARC` | device-app, workout-extension | not stated | [zos-ui](zos-ui.md#zosuiwidget) |
 | `ARC` | symbol | `hmUI.widget.ARC` | watchface | not stated | [hmUI.widget](hmUI.widget.md#hmuiwidgetarc) |
@@ -174,15 +179,18 @@ answer, since it is a position prop on every widget.
 | `BATTERY` | enum value | `id.BATTERY` | watchface | not stated | [hmSensor](hmSensor.md#hmsensorid) |
 | `BATTERY` | symbol | `hmSensor.id.BATTERY` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridbattery) |
 | `BATTERY` | enum value | `data_type.BATTERY` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `BATTERY` | enum value | `edit_type.BATTERY` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `bg_h` | property | `@zos/ui.QRCODE -> Param.bg_h` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiqrcode) |
 | `bg_radius` | property | `@zos/ui.QRCODE -> Param.bg_radius` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiqrcode) |
 | `bg_w` | property | `@zos/ui.QRCODE -> Param.bg_w` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiqrcode) |
 | `bg_x` | property | `@zos/ui.QRCODE -> Param.bg_x` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiqrcode) |
 | `bg_y` | property | `@zos/ui.QRCODE -> Param.bg_y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiqrcode) |
+| `BIO_CHARGE` | enum value | `data_type.BIO_CHARGE` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `BIO_CHARGE` | enum value | `edit_type.BIO_CHARGE` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `BloodOxygen` | symbol | `@zos/sensor.BloodOxygen` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorbloodoxygen) |
 | `bmi` | property | `@zos/user.addHealthData -> Option.bmi` | device-app | >= 3 | [zos-user](zos-user.md#zosuseraddhealthdata) |
 | `BODY_TEMP` | symbol | `hmSensor.id.BODY_TEMP` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridbody_temp) |
-| `BODY_TEMP` | enum value | `data_type.BODY_TEMP` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `BODY_TEMP` | enum value | `edit_type.BODY_TEMP` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `BodyTemperature` | symbol | `@zos/sensor.BodyTemperature` | device-app | >= 3 | [zos-sensor](zos-sensor.md#zossensorbodytemperature) |
 | `bold` | property | `ui.Text -> Props.bold` | settings | not stated | [ui](ui.md#uitext) |
 | `bold` | property | `ui.TextInput -> Props.bold` | settings | not stated | [ui](ui.md#uitextinput) |
@@ -200,6 +208,7 @@ answer, since it is a position prop on every widget.
 | `buffer` | property | `@zos/fs.writeSync -> Option.buffer` | device-app | >= 2 | [zos-fs](zos-fs.md#zosfswritesync) |
 | `Buffer` | symbol | `@zos/global.Buffer` | device-app | >= 2 | [zos-global](zos-global.md#zosglobalbuffer) |
 | `bufferToString` | symbol | `@zos/utils.bufferToString` | device-app | >= 4 | [zos-utils](zos-utils.md#zosutilsbuffertostring) |
+| `bufferToValue` | symbol | `@zos/utils.bufferToValue` | device-app | >= 5 | [zos-utils](zos-utils.md#zosutilsbuffertovalue) |
 | `build` | property | `@zos/global.AppWidget -> Option.build` | device-app | >= 2 | [zos-global](zos-global.md#zosglobalappwidget) |
 | `build` | property | `@zos/global.DataWidget -> Option.build` | device-app | >= 3.6 | [zos-global](zos-global.md#zosglobaldatawidget) |
 | `build` | property | `@zos/global.Page -> Option.build` | device-app | >= 2 | [zos-global](zos-global.md#zosglobalpage) |
@@ -215,6 +224,7 @@ answer, since it is a position prop on every widget.
 | `Buzzer` | symbol | `@zos/ui.Buzzer` | device-app | >= 3.6 | [zos-ui](zos-ui.md#zosuibuzzer) |
 | `cadence` | enum value | `@zos/app-access.getSportData -> SportType` | device-app | >= 3.6 | [zos-app-access](zos-app-access.md#zosapp-accessgetsportdata) |
 | `CAL` | enum value | `data_type.CAL` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `CAL` | enum value | `edit_type.CAL` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `CAL_TARGET` | enum value | `data_type.CAL_TARGET` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `callback` | property | `@zos/app.requestPermission -> Option.callback` | device-app | >= 3 | [zos-app](zos-app.md#zosapprequestpermission) |
 | `callback` | property | `@zos/interaction.onDigitalCrown -> Option.callback` | device-app | >= 2 | [zos-interaction](zos-interaction.md#zosinteractionondigitalcrown) |
@@ -243,6 +253,8 @@ answer, since it is a position prop on every widget.
 | `CANVAS` | symbol | `@zos/ui.CANVAS` | device-app | >= 3 | [zos-ui](zos-ui.md#zosuicanvas) |
 | `capsuleButton` | property | `@zos/interaction.createModal -> Option.capsuleButton` | device-app | >= 2 | [zos-interaction](zos-interaction.md#zosinteractioncreatemodal) |
 | `category` | property | `@zos/ui.SPORT_DATA -> Param.category` | device-app | >= 3.6 | [zos-ui](zos-ui.md#zosuisport_data) |
+| `cborDecode` | symbol | `@zos/utils.cborDecode` | device-app | >= 5 | [zos-utils](zos-utils.md#zosutilscbordecode) |
+| `cborEncode` | symbol | `@zos/utils.cborEncode` | device-app | >= 5 | [zos-utils](zos-utils.md#zosutilscborencode) |
 | `CENTER_H` | enum value | `align.CENTER_H` | device-app, workout-extension | not stated | [zos-ui](zos-ui.md#zosuialign) |
 | `CENTER_H` | enum value | `align.CENTER_H` | watchface | not stated | [hmUI](hmUI.md#hmuialign) |
 | `CENTER_V` | enum value | `align.CENTER_V` | device-app, workout-extension | not stated | [zos-ui](zos-ui.md#zosuialign) |
@@ -394,6 +406,7 @@ answer, since it is a position prop on every widget.
 | `count` | property | `hmSensor.id.WEATHER -> ForecastData.count` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridweather) |
 | `count` | property | `hmSensor.id.WEATHER -> TideData.count` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridweather) |
 | `COUNT_DOWN` | enum value | `data_type.COUNT_DOWN` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `COUNT_DOWN` | enum value | `edit_type.COUNT_DOWN` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `CRC16` | enum value | `alg.CRC16` | device-app | not stated | [zos-crypto](zos-crypto.md#zoscryptoalg) |
 | `CRC32` | enum value | `alg.CRC32` | device-app | not stated | [zos-crypto](zos-crypto.md#zoscryptoalg) |
 | `CRCCrypto` | symbol | `@zos/crypto.CRCCrypto` | device-app | not stated | [zos-crypto](zos-crypto.md#zoscryptocrccrypto) |
@@ -436,6 +449,8 @@ answer, since it is a position prop on every widget.
 | `cycleList` | property | `@zos/ui.CYCLE_LIST -> ItemFocusChangeFunc.cycleList` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuicycle_list) |
 | `dailypai` | property | `hmSensor.id.PAI -> pai.dailypai` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridpai) |
 | `data` | property | `@zos/app-access.getSportData -> CallbackResult.data` | device-app | >= 3.6 | [zos-app-access](zos-app-access.md#zosapp-accessgetsportdata) |
+| `data` | property | `@zos/ble/TransferFile.TransferFile.getInbox -> ChangeEvent.data` | device-app | >= 3 | [zos-ble-TransferFile](zos-ble-TransferFile.md#zosbletransferfiletransferfile) |
+| `data` | property | `@zos/ble/TransferFile.TransferFile.getInbox -> ProgressEvent.data` | device-app | >= 3 | [zos-ble-TransferFile](zos-ble-TransferFile.md#zosbletransferfiletransferfile) |
 | `data` | property | `@zos/crypto.AESCrypto.encrypt -> AESCipherResult.data` | device-app | not stated | [zos-crypto](zos-crypto.md#zoscryptoaescrypto) |
 | `data` | property | `@zos/crypto.AESCrypto.decrypt -> AESCipherResult.data` | device-app | not stated | [zos-crypto](zos-crypto.md#zoscryptoaescrypto) |
 | `data` | property | `@zos/crypto.CRCCrypto.encrypt -> CRCResult.data` | device-app | not stated | [zos-crypto](zos-crypto.md#zoscryptocrccrypto) |
@@ -471,9 +486,8 @@ answer, since it is a position prop on every widget.
 | `data_type_config_count` | property | `@zos/ui.SCROLL_LIST -> Param.data_type_config_count` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `DATASET` | property | `@zos/ui.setProperty -> PropertyId.DATASET` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuisetproperty) |
 | `DataWidget` | symbol | `@zos/global.DataWidget` | device-app | >= 3.6 | [zos-global](zos-global.md#zosglobaldatawidget) |
-| `date` | property | `@zos/ble/TransferFile.TransferFile.getInbox -> ChangeEvent.date` | device-app | >= 3 | [zos-ble-TransferFile](zos-ble-TransferFile.md#zosbletransferfiletransferfile) |
-| `date` | property | `@zos/ble/TransferFile.TransferFile.getInbox -> ProgressEvent.date` | device-app | >= 3 | [zos-ble-TransferFile](zos-ble-TransferFile.md#zosbletransferfiletransferfile) |
 | `date` | symbol | `hmUI.date` | watchface | not stated | [hmUI](hmUI.md#hmuidate) |
+| `DATE` | enum value | `edit_type.DATE` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `DATE_FORMAT_DMY` | symbol | `@zos/settings.DATE_FORMAT_DMY` | device-app | >= 2 | [zos-settings](zos-settings.md#zossettingsdate_format_dmy) |
 | `DATE_FORMAT_DMY` | enum value | `@zos/settings.getDateFormat -> Date format constants` | device-app | >= 2 | [zos-settings](zos-settings.md#zossettingsgetdateformat) |
 | `DATE_FORMAT_MDY` | symbol | `@zos/settings.DATE_FORMAT_MDY` | device-app | >= 2 | [zos-settings](zos-settings.md#zossettingsdate_format_mdy) |
@@ -532,6 +546,7 @@ answer, since it is a position prop on every widget.
 | `Distance` | symbol | `@zos/sensor.Distance` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensordistance) |
 | `DISTANCE` | symbol | `hmSensor.id.DISTANCE` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoriddistance) |
 | `DISTANCE` | enum value | `data_type.DISTANCE` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `DISTANCE` | enum value | `edit_type.DISTANCE` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `DISTANCE_TOTAL` | enum value | `sport_data.DISTANCE_TOTAL` | workout-extension | not stated | [zos-ui](zos-ui.md#zosuisport_data) |
 | `DISTANCE_UNIT_IMPERIAL` | symbol | `@zos/settings.DISTANCE_UNIT_IMPERIAL` | device-app | >= 2 | [zos-settings](zos-settings.md#zossettingsdistance_unit_imperial) |
 | `DISTANCE_UNIT_IMPERIAL` | enum value | `@zos/settings.getDistanceUnit -> Distance unit constants` | device-app | >= 2 | [zos-settings](zos-settings.md#zossettingsgetdistanceunit) |
@@ -562,6 +577,7 @@ answer, since it is a position prop on every widget.
 | `ecp_dp` | symbol | `@zos/crypto.ecp_dp` | device-app | not stated | [zos-crypto](zos-crypto.md#zoscryptoecp_dp) |
 | `ecp_dp_mode` | property | `@zos/crypto.ECDSACrypto -> ECDSAOptions.ecp_dp_mode` | device-app | not stated | [zos-crypto](zos-crypto.md#zoscryptoecdsacrypto) |
 | `edit_id` | property | `@zos/ui.SPORT_DATA -> Param.edit_id` | device-app | >= 3.6 | [zos-ui](zos-ui.md#zosuisport_data) |
+| `edit_type` | symbol | `hmUI.edit_type` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `edit_widget_group_type` | symbol | `@zos/ui.edit_widget_group_type` | workout-extension | not stated | [zos-ui](zos-ui.md#zosuiedit_widget_group_type) |
 | `elapsed_time` | property | `@zos/sensor.Geolocation.onGnssChange -> Info.elapsed_time` | device-app | >= 2.1 | [zos-sensor](zos-sensor.md#zossensorgeolocation) |
 | `element_height` | property | `@zos/ui.PAGE_INDICATOR -> Param.element_height` | device-app | >= 2.1 | [zos-ui](zos-ui.md#zosuipage_indicator) |
@@ -572,6 +588,7 @@ answer, since it is a position prop on every widget.
 | `emit` | member | `@zos/utils.EventBus.emit()` | device-app | >= 2 | [zos-utils](zos-utils.md#zosutilseventbus) |
 | `emitCustomSystemEvent` | symbol | `@zos/app.emitCustomSystemEvent` | device-app | >= 3 | [zos-app](zos-app.md#zosappemitcustomsystemevent) |
 | `EMOJI` | enum value | `inputType.EMOJI` | device-app | not stated | [zos-ui](zos-ui.md#zosuiinputtype) |
+| `enable_scroll_bar` | property | `@zos/ui.LIST_VIEW -> Param.enable_scroll_bar` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `enable_scroll_bar` | property | `@zos/ui.SCROLL_LIST -> Param.enable_scroll_bar` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `encoding` | property | `@zos/fs.readFileSync -> Options.encoding` | device-app | >= 2 | [zos-fs](zos-fs.md#zosfsreadfilesync) |
 | `encoding` | property | `@zos/fs.writeFileSync -> Options.encoding` | device-app | >= 2 | [zos-fs](zos-fs.md#zosfswritefilesync) |
@@ -614,6 +631,7 @@ answer, since it is a position prop on every widget.
 | `exit` | symbol | `@zos/app-service.exit` | device-app | >= 3 | [zos-app-service](zos-app-service.md#zosapp-serviceexit) |
 | `exit` | symbol | `@zos/router.exit` | device-app | >= 2 | [zos-router](zos-router.md#zosrouterexit) |
 | `FAILURE` | enum value | `@zos/sensor.Buzzer.getSourceType -> Type` | device-app | >= 3.6 | [zos-sensor](zos-sensor.md#zossensorbuzzer) |
+| `FAT_BURN` | enum value | `edit_type.FAT_BURN` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `FAT_BURNING` | enum value | `data_type.FAT_BURNING` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `FAT_BURNING_TARGET` | enum value | `data_type.FAT_BURNING_TARGET` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `FAT_BURRING` | symbol | `hmSensor.id.FAT_BURRING` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridfat_burring) |
@@ -652,6 +670,7 @@ answer, since it is a position prop on every widget.
 | `flag` | property | `@zos/fs.openSync -> Option.flag` | device-app | >= 2 | [zos-fs](zos-fs.md#zosfsopensync) |
 | `flag` | property | `@zos/sensor.HeartRate.getAFibRecord -> AfibInfo.flag` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorheartrate) |
 | `FLOOR` | enum value | `data_type.FLOOR` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `FLOOR` | enum value | `edit_type.FLOOR` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `focus` | property | `@zos/ui.SCROLL_LIST -> ItemFocusChangeFunc.focus` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `font` | property | `@zos/ui.BUTTON -> Param.font` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuibutton) |
 | `font` | property | `@zos/ui.TEXT -> Param.font` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuitext) |
@@ -665,6 +684,7 @@ answer, since it is a position prop on every widget.
 | `forecastData` | property | `hmSensor.id.WEATHER -> ForecastWeather.forecastData` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridweather) |
 | `format` | property | `@zos/sensor.Geolocation.getLatitude -> Option.format` | device-app | >= 2.1 | [zos-sensor](zos-sensor.md#zossensorgeolocation) |
 | `format` | property | `@zos/sensor.Geolocation.getLongitude -> Option.format` | device-app | >= 2.1 | [zos-sensor](zos-sensor.md#zossensorgeolocation) |
+| `free` | property | `@zos/device.getDataDiskInfo -> SuccessResult.free` | device-app | >= 5 | [zos-device](zos-device.md#zosdevicegetdatadiskinfo) |
 | `free` | property | `@zos/device.getDiskInfo -> Result.free` | device-app | >= 2 | [zos-device](zos-device.md#zosdevicegetdiskinfo) |
 | `free` | property | `hmSetting.getDiskInfo -> diskInfo.free` | watchface | not stated | [hmSetting](hmSetting.md#hmsettinggetdiskinfo) |
 | `FREE_TRAINING` | enum value | `data_type.FREE_TRAINING` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
@@ -742,6 +762,7 @@ answer, since it is a position prop on every widget.
 | `getCurrent` | member | `@zos/sensor.Stress.getCurrent()` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorstress) |
 | `getCurrentPage` | symbol | `@zos/global.getCurrentPage` | device-app | >= 2 | [zos-global](zos-global.md#zosglobalgetcurrentpage) |
 | `getDailySummary` | member | `@zos/sensor.HeartRate.getDailySummary()` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorheartrate) |
+| `getDataDiskInfo` | symbol | `@zos/device.getDataDiskInfo` | device-app | >= 5 | [zos-device](zos-device.md#zosdevicegetdatadiskinfo) |
 | `getDate` | member | `@zos/sensor.Time.getDate()` | device-app, workout-extension | >= 2 | [zos-sensor](zos-sensor.md#zossensortime) |
 | `getDateFormat` | symbol | `@zos/settings.getDateFormat` | device-app | >= 2 | [zos-settings](zos-settings.md#zossettingsgetdateformat) |
 | `getDateFormat` | symbol | `hmSetting.getDateFormat` | watchface | not stated | [hmSetting](hmSetting.md#hmsettinggetdateformat) |
@@ -819,6 +840,7 @@ answer, since it is a position prop on every widget.
 | `getProfile` | symbol | `@zos/user.getProfile` | device-app | >= 2 | [zos-user](zos-user.md#zosusergetprofile) |
 | `getProperty` | symbol | `@zos/ui.getProperty` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuigetproperty) |
 | `getProperty` | symbol | `hmUI.getProperty` | watchface | not stated | [hmUI](hmUI.md#hmuigetproperty) |
+| `getRandomValues` | symbol | `@zos/crypto.getRandomValues` | device-app | >= 5 | [zos-crypto](zos-crypto.md#zoscryptogetrandomvalues) |
 | `getResting` | member | `@zos/sensor.HeartRate.getResting()` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorheartrate) |
 | `getRtlLayout` | symbol | `@zos/ui.getRtlLayout` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuigetrtllayout) |
 | `getScene` | symbol | `@zos/app.getScene` | device-app, watchface | >= 2 | [zos-app](zos-app.md#zosappgetscene) |
@@ -907,6 +929,7 @@ answer, since it is a position prop on every widget.
 | `h` | property | `@zos/ui.HISTOGRAM -> XText.h` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuihistogram) |
 | `h` | property | `@zos/ui.HISTOGRAM -> yText.h` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuihistogram) |
 | `h` | property | `@zos/ui.IMG -> Param.h` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiimg) |
+| `h` | property | `@zos/ui.LIST_VIEW -> Param.h` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `h` | property | `@zos/ui.PAGE_INDICATOR -> Param.h` | device-app | >= 2.1 | [zos-ui](zos-ui.md#zosuipage_indicator) |
 | `h` | property | `@zos/ui.QRCODE -> Param.h` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiqrcode) |
 | `h` | property | `@zos/ui.RADIO_GROUP -> radioGroupParam.h` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiradio_group) |
@@ -936,6 +959,7 @@ answer, since it is a position prop on every widget.
 | `has` | member | `@zos/storage.TypedStorage.has()` | device-app | >= 3 | [zos-storage](zos-storage.md#zosstoragetypedstorage) |
 | `HEART` | symbol | `hmSensor.id.HEART` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridheart) |
 | `HEART` | enum value | `data_type.HEART` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `HEART` | enum value | `edit_type.HEART` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `HeartRate` | symbol | `@zos/sensor.HeartRate` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorheartrate) |
 | `height` | property | `@zos/device.getDeviceInfo -> Result.height` | device-app | >= 2 | [zos-device](zos-device.md#zosdevicegetdeviceinfo) |
 | `height` | property | `@zos/page.setScrollMode -> Options.height` | device-app | >= 2 | [zos-page](zos-page.md#zospagesetscrollmode) |
@@ -967,7 +991,9 @@ answer, since it is a position prop on every widget.
 | `hourAvgofDay` | property | `hmSensor.id.SPO2 -> spo2.hourAvgofDay` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridspo2) |
 | `HR` | enum value | `sport_data.HR` | workout-extension | not stated | [zos-ui](zos-ui.md#zosuisport_data) |
 | `hr_value` | property | `@zos/sensor.HeartRate.getDailySummary -> Maximum.hr_value` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorheartrate) |
+| `HRV` | enum value | `data_type.HRV` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `HUMIDITY` | enum value | `data_type.HUMIDITY` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `HUMIDITY` | enum value | `edit_type.HUMIDITY` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `icon` | property | `ui.TextImageRow -> Props.icon` | settings | not stated | [ui](ui.md#uitextimagerow) |
 | `iconColor` | property | `ui.TextImageRow -> Props.iconColor` | settings | not stated | [ui](ui.md#uitextimagerow) |
 | `iconRight` | property | `ui.TextImageRow -> Props.iconRight` | settings | not stated | [ui](ui.md#uitextimagerow) |
@@ -1055,6 +1081,8 @@ answer, since it is a position prop on every widget.
 | `isFocus` | property | `@zos/ui.CYCLE_IMAGE_TEXT_LIST -> ItemFocusChangeFunc.isFocus` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuicycle_image_text_list) |
 | `isFocus` | property | `@zos/ui.CYCLE_LIST -> ItemFocusChangeFunc.isFocus` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuicycle_list) |
 | `isPlaying` | property | `hmSensor.id.MUSIC -> music.isPlaying` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridmusic) |
+| `isSuccess` | property | `@zos/device.getDataDiskInfo -> SuccessResult.isSuccess` | device-app | >= 5 | [zos-device](zos-device.md#zosdevicegetdatadiskinfo) |
+| `isSuccess` | property | `@zos/device.getDataDiskInfo -> FailResult.isSuccess` | device-app | >= 5 | [zos-device](zos-device.md#zosdevicegetdatadiskinfo) |
 | `isYaw` | property | `@zos/sensor.Workout.getWorkoutTrackNavInfo -> WorkoutTrackNavInfo.isYaw` | device-app | >= 3 | [zos-sensor](zos-sensor.md#zossensorworkout) |
 | `italic` | property | `ui.Text -> Props.italic` | settings | not stated | [ui](ui.md#uitext) |
 | `item_alpha` | property | `@zos/ui.HISTOGRAM -> Param.item_alpha` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuihistogram) |
@@ -1064,12 +1092,15 @@ answer, since it is a position prop on every widget.
 | `item_bg_radius` | property | `@zos/ui.SCROLL_LIST -> ItemConfig.item_bg_radius` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `item_click_func` | property | `@zos/ui.CYCLE_IMAGE_TEXT_LIST -> Param.item_click_func` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuicycle_image_text_list) |
 | `item_click_func` | property | `@zos/ui.CYCLE_LIST -> Param.item_click_func` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuicycle_list) |
+| `item_click_func` | property | `@zos/ui.LIST_VIEW -> Param.item_click_func` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `item_click_func` | property | `@zos/ui.SCROLL_LIST -> Param.item_click_func` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `item_color` | property | `@zos/ui.HISTOGRAM -> Param.item_color` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuihistogram) |
 | `item_common_focus` | property | `@zos/ui.SCROLL_LIST -> Param.item_common_focus` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `item_config` | property | `@zos/ui.SCROLL_LIST -> Param.item_config` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `item_config_count` | property | `@zos/ui.SCROLL_LIST -> Param.item_config_count` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
+| `item_drag_max_distance` | property | `@zos/ui.LIST_VIEW -> Param.item_drag_max_distance` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `item_drag_max_distance` | property | `@zos/ui.SCROLL_LIST -> Param.item_drag_max_distance` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
+| `item_enable_horizon_drag` | property | `@zos/ui.LIST_VIEW -> Param.item_enable_horizon_drag` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `item_enable_horizon_drag` | property | `@zos/ui.SCROLL_LIST -> Param.item_enable_horizon_drag` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `item_focus_change_func` | property | `@zos/ui.CYCLE_IMAGE_TEXT_LIST -> Param.item_focus_change_func` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuicycle_image_text_list) |
 | `item_focus_change_func` | property | `@zos/ui.CYCLE_LIST -> Param.item_focus_change_func` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuicycle_list) |
@@ -1085,6 +1116,7 @@ answer, since it is a position prop on every widget.
 | `item_max_height` | property | `@zos/ui.HISTOGRAM -> Param.item_max_height` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuihistogram) |
 | `item_radius` | property | `@zos/ui.HISTOGRAM -> Param.item_radius` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuihistogram) |
 | `item_space` | property | `@zos/ui.HISTOGRAM -> Param.item_space` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuihistogram) |
+| `item_space` | property | `@zos/ui.LIST_VIEW -> Param.item_space` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `item_space` | property | `@zos/ui.SCROLL_LIST -> Param.item_space` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `item_start_y` | property | `@zos/ui.HISTOGRAM -> Param.item_start_y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuihistogram) |
 | `item_text_align_h` | property | `@zos/ui.CYCLE_IMAGE_TEXT_LIST -> Param.item_text_align_h` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuicycle_image_text_list) |
@@ -1205,6 +1237,7 @@ answer, since it is a position prop on every widget.
 | `list` | property | `@zos/ui.SCROLL_LIST -> ItemClickFunc.list` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `list` | property | `@zos/ui.SCROLL_LIST -> ItemFocusChangeFunc.list` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `LIST_TOP` | enum value | `prop.LIST_TOP` | device-app, workout-extension | not stated | [zos-ui](zos-ui.md#zosuiprop) |
+| `LIST_VIEW` | symbol | `@zos/ui.LIST_VIEW` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `loadedSize` | property | `@zos/ble/TransferFile.TransferFile.getInbox -> ProgressEventData.loadedSize` | device-app | >= 3 | [zos-ble-TransferFile](zos-ble-TransferFile.md#zosbletransferfiletransferfile) |
 | `localStorage` | symbol | `@zos/storage.localStorage` | device-app | >= 3 | [zos-storage](zos-storage.md#zosstoragelocalstorage) |
 | `LocalStorage` | symbol | `@zos/share-storage.LocalStorage` | device-app | >= 3 | [zos-share-storage](zos-share-storage.md#zosshare-storagelocalstorage) |
@@ -1220,6 +1253,8 @@ answer, since it is a position prop on every widget.
 | `low` | property | `@zos/sensor.Weather.getForecastWeather -> ForecastDataItem.low` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorweather) |
 | `low` | property | `hmSensor.id.WEATHER -> ForecastDataItem.low` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridweather) |
 | `lowTemperature` | property | `@zos/settings.getSystemMode -> Result.lowTemperature` | device-app | >= 3 | [zos-settings](zos-settings.md#zossettingsgetsystemmode) |
+| `LTHR` | enum value | `data_type.LTHR` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `LTPACE` | enum value | `data_type.LTPACE` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `lunar_day` | property | `hmSensor.id.TIME -> time.lunar_day` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridtime) |
 | `lunar_days_array` | property | `@zos/sensor.Time.getLunarMonthCalendar -> LunarMonthCalendar.lunar_days_array` | device-app, workout-extension | >= 2 | [zos-sensor](zos-sensor.md#zossensortime) |
 | `lunar_festival` | property | `hmSensor.id.TIME -> time.lunar_festival` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridtime) |
@@ -1280,6 +1315,9 @@ answer, since it is a position prop on every widget.
 | `MONTH_RUN_DISTANCE` | enum value | `data_type.MONTH_RUN_DISTANCE` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `MONTH_RUN_TIMES` | enum value | `data_type.MONTH_RUN_TIMES` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `MOON` | enum value | `data_type.MOON` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `MOON` | enum value | `edit_type.MOON` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
+| `MOON_RISE` | enum value | `data_type.MOON_RISE` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `MOON_SET` | enum value | `data_type.MOON_SET` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `MORE` | enum value | `prop.MORE` | device-app, workout-extension | not stated | [zos-ui](zos-ui.md#zosuiprop) |
 | `motion` | property | `@zos/interaction.onWristMotion -> Params.motion` | device-app | >= 3 | [zos-interaction](zos-interaction.md#zosinteractiononwristmotion) |
 | `MOVE` | enum value | `event.MOVE` | device-app | not stated | [zos-ui](zos-ui.md#zosuievent) |
@@ -1515,8 +1553,11 @@ answer, since it is a position prop on every widget.
 | `pagePlugin` | symbol | `@zeppos/zml/2.0/module/messaging/plugin/page.pagePlugin` | device-app | not stated | [zeppos-zml-2.0-module-messaging-plugin-page](zeppos-zml-2.0-module-messaging-plugin-page.md#zepposzml20modulemessagingpluginpagepageplugin) |
 | `Pai` | symbol | `@zos/sensor.Pai` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorpai) |
 | `PAI` | symbol | `hmSensor.id.PAI` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridpai) |
+| `PAI` | enum value | `edit_type.PAI` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `PAI_DAILY` | enum value | `data_type.PAI_DAILY` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `PAI_DAILY` | enum value | `edit_type.PAI_DAILY` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `PAI_WEEKLY` | enum value | `data_type.PAI_WEEKLY` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `PAI_WEEKLY` | enum value | `edit_type.PAI_WEEKLY` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `pair` | property | `@zos/ble.mstBuildProfile -> ProfileObj.pair` | device-app | >= 3 | [zos-ble](zos-ble.md#zosblemstbuildprofile) |
 | `paragraph` | property | `ui.Text -> Props.paragraph` | settings | not stated | [ui](ui.md#uitext) |
 | `param` | property | `@zos/alarm.set -> Option.param` | device-app | >= 3 | [zos-alarm](zos-alarm.md#zosalarmset) |
@@ -1581,6 +1622,7 @@ answer, since it is a position prop on every widget.
 | `pos_x` | property | `hmUI.widget.IMG -> Param.pos_x` | watchface | not stated | [hmUI.widget](hmUI.widget.md#hmuiwidgetimg) |
 | `pos_y` | property | `@zos/ui.FILL_RECT -> Param.pos_y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuifill_rect) |
 | `pos_y` | property | `@zos/ui.IMG -> Param.pos_y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiimg) |
+| `pos_y` | property | `@zos/ui.LIST_VIEW -> Param.pos_y` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `pos_y` | property | `@zos/ui.STROKE_RECT -> Param.pos_y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuistroke_rect) |
 | `pos_y` | property | `@zos/ui.VIEW_CONTAINER -> Param.pos_y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiview_container) |
 | `pos_y` | property | `hmUI.widget.IMG -> Param.pos_y` | watchface | not stated | [hmUI.widget](hmUI.widget.md#hmuiwidgetimg) |
@@ -1923,6 +1965,7 @@ answer, since it is a position prop on every widget.
 | `Sleep` | symbol | `@zos/sensor.Sleep` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorsleep) |
 | `SLEEP` | symbol | `hmSensor.id.SLEEP` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridsleep) |
 | `SLEEP` | enum value | `data_type.SLEEP` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `SLEEP` | enum value | `edit_type.SLEEP` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `slide_select_x` | property | `@zos/ui.SLIDE_SWITCH -> Param.slide_select_x` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuislide_switch) |
 | `slide_src` | property | `@zos/ui.SLIDE_SWITCH -> Param.slide_src` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuislide_switch) |
 | `SLIDE_SWITCH` | symbol | `@zos/ui.SLIDE_SWITCH` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuislide_switch) |
@@ -1932,6 +1975,7 @@ answer, since it is a position prop on every widget.
 | `Slider` | symbol | `ui.Slider` | settings | not stated | [ui](ui.md#uislider) |
 | `slideSwitch` | property | `@zos/ui.SLIDE_SWITCH -> CheckedChangeFunc.slideSwitch` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuislide_switch) |
 | `snap_to_center` | property | `@zos/ui.SCROLL_LIST -> Param.snap_to_center` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
+| `snap_type` | property | `@zos/ui.LIST_VIEW -> Param.snap_type` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `snap_type` | property | `@zos/ui.SCROLL_LIST -> Param.snap_type` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiscroll_list) |
 | `snr` | property | `@zos/sensor.Geolocation.onGnssChange -> Satellite.snr` | device-app | >= 2.1 | [zos-sensor](zos-sensor.md#zossensorgeolocation) |
 | `solar_festival` | property | `hmSensor.id.TIME -> time.solar_festival` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridtime) |
@@ -1946,6 +1990,7 @@ answer, since it is a position prop on every widget.
 | `spo2` | property | `@zos/sensor.BloodOxygen.getLastFewHour -> Data.spo2` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorbloodoxygen) |
 | `SPO2` | symbol | `hmSensor.id.SPO2` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridspo2) |
 | `SPO2` | enum value | `data_type.SPO2` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `SPO2` | enum value | `edit_type.SPO2` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `sport_data` | symbol | `@zos/ui.sport_data` | workout-extension | not stated | [zos-ui](zos-ui.md#zosuisport_data) |
 | `SPORT_DATA` | symbol | `@zos/ui.SPORT_DATA` | device-app | >= 3.6 | [zos-ui](zos-ui.md#zosuisport_data) |
 | `SPORT_DATA` | enum value | `widget.SPORT_DATA` | device-app, workout-extension | not stated | [zos-ui](zos-ui.md#zosuiwidget) |
@@ -1962,6 +2007,7 @@ answer, since it is a position prop on every widget.
 | `Stand` | symbol | `@zos/sensor.Stand` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorstand) |
 | `STAND` | symbol | `hmSensor.id.STAND` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridstand) |
 | `STAND` | enum value | `data_type.STAND` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `STAND` | enum value | `edit_type.STAND` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `STAND_TARGET` | enum value | `data_type.STAND_TARGET` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `STANDARD_CROWN` | property | `@zos/sensor.Vibrator.getType -> Type.STANDARD_CROWN` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorvibrator) |
 | `standby` | property | `@zos/display.getSettings -> Result.standby` | device-app | >= 3 | [zos-display](zos-display.md#zosdisplaygetsettings) |
@@ -2023,6 +2069,7 @@ answer, since it is a position prop on every widget.
 | `Step` | symbol | `@zos/sensor.Step` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorstep) |
 | `STEP` | symbol | `hmSensor.id.STEP` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridstep) |
 | `STEP` | enum value | `data_type.STEP` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `STEP` | enum value | `edit_type.STEP` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `STEP_TARGET` | enum value | `data_type.STEP_TARGET` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `stop` | symbol | `@zos/app-service.stop` | device-app | >= 3 | [zos-app-service](zos-app-service.md#zosapp-servicestop) |
 | `stop` | member | `@zos/media.Player.stop()` | device-app | >= 3 | [zos-media](zos-media.md#zosmediaplayer) |
@@ -2043,6 +2090,7 @@ answer, since it is a position prop on every widget.
 | `STOP` | enum value | `anim_status.STOP` | device-app | not stated | [zos-ui](zos-ui.md#zosuianim_status) |
 | `STOP` | enum value | `anim_status.STOP` | watchface | not stated | [hmUI](hmUI.md#hmuianim_status) |
 | `STOP_WATCH` | enum value | `data_type.STOP_WATCH` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `STOP_WATCH` | enum value | `edit_type.STOP_WATCH` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `stopTimer` | symbol | `@zos/timer.stopTimer` | device-app | >= 4 | [zos-timer](zos-timer.md#zostimerstoptimer) |
 | `stopTimer` | symbol | `timer.stopTimer` | watchface | not stated | [timer](timer.md#timerstoptimer) |
 | `store` | property | `@zos/alarm.set -> Option.store` | device-app | >= 3 | [zos-alarm](zos-alarm.md#zosalarmset) |
@@ -2051,6 +2099,7 @@ answer, since it is a position prop on every widget.
 | `Stress` | symbol | `@zos/sensor.Stress` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorstress) |
 | `STRESS` | symbol | `hmSensor.id.STRESS` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridstress) |
 | `STRESS` | enum value | `data_type.STRESS` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `STRESS` | enum value | `edit_type.STRESS` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `stringToBuffer` | symbol | `@zos/utils.stringToBuffer` | device-app | >= 4 | [zos-utils](zos-utils.md#zosutilsstringtobuffer) |
 | `STROKE_RECT` | symbol | `@zos/ui.STROKE_RECT` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuistroke_rect) |
 | `STROKE_RECT` | enum value | `widget.STROKE_RECT` | device-app, workout-extension | not stated | [zos-ui](zos-ui.md#zosuiwidget) |
@@ -2080,9 +2129,12 @@ answer, since it is a position prop on every widget.
 | `subtitle` | property | `@zos/ui.PICKER -> Param.subtitle` | device-app | >= 3 | [zos-ui](zos-ui.md#zosuipicker) |
 | `SUBTITLE` | property | `@zos/ui.PICKER -> Property Operations.prop.SUBTITLE` | device-app | >= 3 | [zos-ui](zos-ui.md#zosuipicker) |
 | `SUCCESS` | enum value | `@zos/sensor.Buzzer.getSourceType -> Type` | device-app | >= 3.6 | [zos-sensor](zos-sensor.md#zossensorbuzzer) |
+| `SUN` | enum value | `edit_type.SUN` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `SUN_CURRENT` | enum value | `data_type.SUN_CURRENT` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `SUN_RISE` | enum value | `data_type.SUN_RISE` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `SUN_RISE` | enum value | `edit_type.SUN_RISE` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `SUN_SET` | enum value | `data_type.SUN_SET` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `SUN_SET` | enum value | `edit_type.SUN_SET` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `sunrise` | property | `@zos/sensor.Weather.getForecastWeather -> TideDataItem.sunrise` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorweather) |
 | `sunrise` | property | `hmSensor.id.WEATHER -> TideDataItem.sunrise` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridweather) |
 | `sunset` | property | `@zos/sensor.Weather.getForecastWeather -> TideDataItem.sunset` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorweather) |
@@ -2230,6 +2282,7 @@ answer, since it is a position prop on every widget.
 | `target` | property | `hmSensor.id.FAT_BURRING -> fatburn.target` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridfat_burring) |
 | `target` | property | `hmSensor.id.STAND -> stand.target` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridstand) |
 | `target` | property | `hmSensor.id.STEP -> step.target` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridstep) |
+| `TEMPERATURE` | enum value | `edit_type.TEMPERATURE` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `TEMPERATURE_UNIT_CENTIGRADE` | enum value | `@zos/settings.getTemperatureUnit -> Temperature unit constants` | device-app | >= 2.1 | [zos-settings](zos-settings.md#zossettingsgettemperatureunit) |
 | `TEMPERATURE_UNIT_CENTIGRADE` | symbol | `@zos/settings.TEMPERATURE_UNIT_CENTIGRADE` | device-app | >= 2 | [zos-settings](zos-settings.md#zossettingstemperature_unit_centigrade) |
 | `TEMPERATURE_UNIT_FAHRENHEIT` | enum value | `@zos/settings.getTemperatureUnit -> Temperature unit constants` | device-app | >= 2.1 | [zos-settings](zos-settings.md#zossettingsgettemperatureunit) |
@@ -2336,6 +2389,7 @@ answer, since it is a position prop on every widget.
 | `TOP` | enum value | `align.TOP` | watchface | not stated | [hmUI](hmUI.md#hmuialign) |
 | `top4_cn_val` | property | `@zos/sensor.Geolocation.onGnssChange -> Info.top4_cn_val` | device-app | >= 2.1 | [zos-sensor](zos-sensor.md#zossensorgeolocation) |
 | `total` | property | `@zos/app.getPerformance -> SystemMemory.total` | device-app | >= 4 | [zos-app](zos-app.md#zosappgetperformance) |
+| `total` | property | `@zos/device.getDataDiskInfo -> SuccessResult.total` | device-app | >= 5 | [zos-device](zos-device.md#zosdevicegetdatadiskinfo) |
 | `total` | property | `@zos/device.getDiskInfo -> Result.total` | device-app | >= 2 | [zos-device](zos-device.md#zosdevicegetdiskinfo) |
 | `total` | property | `hmSetting.getDiskInfo -> diskInfo.total` | watchface | not stated | [hmSetting](hmSetting.md#hmsettinggetdiskinfo) |
 | `total_count` | enum value | `@zos/app-access.getSportData -> SportType` | device-app | >= 3.6 | [zos-app-access](zos-app-access.md#zosapp-accessgetsportdata) |
@@ -2404,6 +2458,7 @@ answer, since it is a position prop on every widget.
 | `used` | property | `@zos/app.getPerformance -> AppMemory.used` | device-app | >= 4 | [zos-app](zos-app.md#zosappgetperformance) |
 | `used` | property | `@zos/app.getPerformance -> LeakingMemory.used` | device-app | >= 4 | [zos-app](zos-app.md#zosappgetperformance) |
 | `used` | property | `@zos/app.getPerformance -> MemoryModule.used` | device-app | >= 4 | [zos-app](zos-app.md#zosappgetperformance) |
+| `used` | property | `@zos/device.getDataDiskInfo -> SuccessResult.used` | device-app | >= 5 | [zos-device](zos-device.md#zosdevicegetdatadiskinfo) |
 | `utc` | property | `@zos/router.setLaunchAppTimeout -> Option.utc` | device-app | >= 2 | [zos-router](zos-router.md#zosroutersetlaunchapptimeout) |
 | `utc` | property | `hmSensor.id.TIME -> time.utc` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridtime) |
 | `uuid` | property | `@zos/ble.mstBuildProfile -> ServiceObj.uuid` | device-app | >= 3 | [zos-ble](zos-ble.md#zosblemstbuildprofile) |
@@ -2412,6 +2467,7 @@ answer, since it is a position prop on every widget.
 | `uuid` | property | `@zos/ble.mstStartScan -> ServiceData.uuid` | device-app | >= 3 | [zos-ble](zos-ble.md#zosblemststartscan) |
 | `uuid` | property | `@zos/device.getDeviceInfo -> Result.uuid` | device-app | >= 2 | [zos-device](zos-device.md#zosdevicegetdeviceinfo) |
 | `UVI` | enum value | `data_type.UVI` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `UVI` | enum value | `edit_type.UVI` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `v_space` | property | `@zos/ui.PAGE_INDICATOR -> Param.v_space` | device-app | >= 2.1 | [zos-ui](zos-ui.md#zosuipage_indicator) |
 | `val` | property | `@zos/sensor.HeartRate.getAFibRecord -> AfibInfo.val` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorheartrate) |
 | `val` | property | `@zos/ui.setProperty -> Parameters.val` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuisetproperty) |
@@ -2430,6 +2486,7 @@ answer, since it is a position prop on every widget.
 | `value` | property | `ui.TextInput -> Props.value` | settings | not stated | [ui](ui.md#uitextinput) |
 | `value` | property | `ui.Toggle -> Props.value` | settings | not stated | [ui](ui.md#uitoggle) |
 | `value_index` | property | `@zos/ui.TIME_PICKER -> CallBack.value_index` | device-app | >= 3.6 | [zos-ui](zos-ui.md#zosuitime_picker) |
+| `valueToBuffer` | symbol | `@zos/utils.valueToBuffer` | device-app | >= 5 | [zos-utils](zos-utils.md#zosutilsvaluetobuffer) |
 | `vertical` | property | `ui.Toast -> Props.vertical` | settings | not stated | [ui](ui.md#uitoast) |
 | `vertical_speed` | enum value | `@zos/app-access.getSportData -> SportType` | device-app | >= 3.6 | [zos-app-access](zos-app-access.md#zosapp-accessgetsportdata) |
 | `vibrate` | property | `@zos/notification.notify -> Option.vibrate` | device-app | >= 3 | [zos-notification](zos-notification.md#zosnotificationnotify) |
@@ -2476,6 +2533,7 @@ answer, since it is a position prop on every widget.
 | `w` | property | `@zos/ui.HISTOGRAM -> yText.w` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuihistogram) |
 | `w` | property | `@zos/ui.IMG -> Param.w` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiimg) |
 | `w` | property | `@zos/ui.KEYBOARD -> Param.w` | device-app | >= 3 | [zos-ui](zos-ui.md#zosuikeyboard) |
+| `w` | property | `@zos/ui.LIST_VIEW -> Param.w` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `w` | property | `@zos/ui.PAGE_INDICATOR -> Param.w` | device-app | >= 2.1 | [zos-ui](zos-ui.md#zosuipage_indicator) |
 | `w` | property | `@zos/ui.PICK_DATE -> Param.w` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuipick_date) |
 | `w` | property | `@zos/ui.QRCODE -> Param.w` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiqrcode) |
@@ -2510,11 +2568,16 @@ answer, since it is a position prop on every widget.
 | `WEAR` | symbol | `hmSensor.id.WEAR` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridwear) |
 | `Weather` | symbol | `@zos/sensor.Weather` | device-app | >= 2 | [zos-sensor](zos-sensor.md#zossensorweather) |
 | `WEATHER` | symbol | `hmSensor.id.WEATHER` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridweather) |
+| `WEATHER` | enum value | `edit_type.WEATHER` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `WEATHER_CURRENT` | enum value | `data_type.WEATHER_CURRENT` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `WEATHER_CURRENT` | enum value | `edit_type.WEATHER_CURRENT` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `WEATHER_HIGH` | enum value | `data_type.WEATHER_HIGH` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `WEATHER_HIGH` | enum value | `edit_type.WEATHER_HIGH` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `WEATHER_LOW` | enum value | `data_type.WEATHER_LOW` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `WEATHER_LOW` | enum value | `edit_type.WEATHER_LOW` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `week` | property | `hmSensor.id.TIME -> time.week` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridtime) |
 | `WEEK` | enum value | `date.WEEK` | watchface | not stated | [hmUI](hmUI.md#hmuidate) |
+| `WEEK` | enum value | `edit_type.WEEK` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
 | `week_days` | property | `@zos/alarm.set -> Option.week_days` | device-app | >= 3 | [zos-alarm](zos-alarm.md#zosalarmset) |
 | `WEEK_FRI` | enum value | `@zos/alarm.set -> Timer weekly constants` | device-app | >= 3 | [zos-alarm](zos-alarm.md#zosalarmset) |
 | `WEEK_FRI` | symbol | `@zos/alarm.WEEK_FRI` | device-app | >= 3 | [zos-alarm](zos-alarm.md#zosalarmweek_fri) |
@@ -2558,6 +2621,9 @@ answer, since it is a position prop on every widget.
 | `width` | property | `hmSetting.getDeviceInfo -> deviceInfo.width` | watchface | not stated | [hmSetting](hmSetting.md#hmsettinggetdeviceinfo) |
 | `width` | property | `ui.Image -> Props.width` | settings | not stated | [ui](ui.md#uiimage) |
 | `WIND` | enum value | `data_type.WIND` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
+| `WIND` | enum value | `edit_type.WIND` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
+| `WIND_DIRECTION` | enum value | `edit_type.WIND_DIRECTION` | watchface | not stated | [hmUI](hmUI.md#hmuiedit_type) |
+| `WIND_SPEED` | enum value | `data_type.WIND_SPEED` | watchface | not stated | [hmUI](hmUI.md#hmuidata_type) |
 | `Workout` | symbol | `@zos/sensor.Workout` | device-app | >= 3 | [zos-sensor](zos-sensor.md#zossensorworkout) |
 | `WORLD_CLOCK` | symbol | `hmSensor.id.WORLD_CLOCK` | watchface | not stated | [hmSensor.id](hmSensor.id.md#hmsensoridworld_clock) |
 | `WorldClock` | symbol | `@zos/sensor.WorldClock` | device-app | >= 3 | [zos-sensor](zos-sensor.md#zossensorworldclock) |
@@ -2599,6 +2665,7 @@ answer, since it is a position prop on every widget.
 | `x` | property | `@zos/ui.KEYBOARD -> Param.x` | device-app | >= 3 | [zos-ui](zos-ui.md#zosuikeyboard) |
 | `x` | property | `@zos/ui.KEYBOARD -> KeyAttr.x` | device-app | >= 3 | [zos-ui](zos-ui.md#zosuikeyboard) |
 | `x` | property | `@zos/ui.KEYBOARD -> Param.x` | device-app | >= 3 | [zos-ui](zos-ui.md#zosuikeyboard) |
+| `x` | property | `@zos/ui.LIST_VIEW -> Param.x` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `x` | property | `@zos/ui.PAGE_INDICATOR -> Param.x` | device-app | >= 2.1 | [zos-ui](zos-ui.md#zosuipage_indicator) |
 | `x` | property | `@zos/ui.PICK_DATE -> Param.x` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuipick_date) |
 | `x` | property | `@zos/ui.QRCODE -> Param.x` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiqrcode) |
@@ -2612,6 +2679,7 @@ answer, since it is a position prop on every widget.
 | `x` | property | `@zos/ui.SPORT_DATA -> Param.x` | device-app | >= 3.6 | [zos-ui](zos-ui.md#zosuisport_data) |
 | `x` | property | `@zos/ui.STROKE_RECT -> Param.x` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuistroke_rect) |
 | `x` | property | `@zos/ui.TEXT -> Param.x` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuitext) |
+| `x` | property | `@zos/ui.TEXT -> getCursorPos.x` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuitext) |
 | `x` | property | `@zos/ui.VIEW_CONTAINER -> Param.x` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiview_container) |
 | `x` | property | `hmUI.setProperty -> PropertyId.x` | watchface | not stated | [hmUI](hmUI.md#hmuisetproperty) |
 | `x` | property | `hmUI.widget.ARC -> Param.x` | watchface | not stated | [hmUI.widget](hmUI.widget.md#hmuiwidgetarc) |
@@ -2658,6 +2726,7 @@ answer, since it is a position prop on every widget.
 | `y` | property | `@zos/ui.IMG_ANIM -> Param.y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiimg_anim) |
 | `y` | property | `@zos/ui.KEYBOARD -> Param.y` | device-app | >= 3 | [zos-ui](zos-ui.md#zosuikeyboard) |
 | `y` | property | `@zos/ui.KEYBOARD -> KeyAttr.y` | device-app | >= 3 | [zos-ui](zos-ui.md#zosuikeyboard) |
+| `y` | property | `@zos/ui.LIST_VIEW -> Param.y` | device-app | >= 5 | [zos-ui](zos-ui.md#zosuilist_view) |
 | `y` | property | `@zos/ui.PAGE_INDICATOR -> Param.y` | device-app | >= 2.1 | [zos-ui](zos-ui.md#zosuipage_indicator) |
 | `y` | property | `@zos/ui.PICK_DATE -> Param.y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuipick_date) |
 | `y` | property | `@zos/ui.QRCODE -> Param.y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiqrcode) |
@@ -2671,6 +2740,7 @@ answer, since it is a position prop on every widget.
 | `y` | property | `@zos/ui.SPORT_DATA -> Param.y` | device-app | >= 3.6 | [zos-ui](zos-ui.md#zosuisport_data) |
 | `y` | property | `@zos/ui.STROKE_RECT -> Param.y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuistroke_rect) |
 | `y` | property | `@zos/ui.TEXT -> Param.y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuitext) |
+| `y` | property | `@zos/ui.TEXT -> getCursorPos.y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuitext) |
 | `y` | property | `@zos/ui.VIEW_CONTAINER -> Param.y` | device-app | >= 2 | [zos-ui](zos-ui.md#zosuiview_container) |
 | `y` | property | `hmUI.setProperty -> PropertyId.y` | watchface | not stated | [hmUI](hmUI.md#hmuisetproperty) |
 | `y` | property | `hmUI.widget.ARC -> Param.y` | watchface | not stated | [hmUI.widget](hmUI.widget.md#hmuiwidgetarc) |
@@ -2710,10 +2780,13 @@ Listed on their own because this is where a bare name stops being an answer.
 - `addListener` — `@zos/ble.addListener` (symbol), `hmBle.addListener` (symbol), `messaging.addListener` (symbol), `settings-storage.addListener` (symbol)
 - `age` — `@zos/user.getProfile` (property), `hmSetting.getUserData` (property)
 - `ALARM` — `@zos/sensor.Buzzer` (enum value), `@zos/sensor.SystemSounds` (property)
+- `ALARM_CLOCK` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `align` — `@zos/ui.align` (symbol), `hmUI.align` (symbol), `ui.Text` (property)
 - `align_h` — `@zos/ui.KEYBOARD` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.TEXT` (property), `hmUI.widget.TEXT` (property), `hmUI.widget.TEXT_IMG` (property)
 - `align_v` — `@zos/ui.TEXT` (property), `hmUI.widget.TEXT` (property)
 - `alpha` — `@zos/ui.CANVAS` (property), `@zos/ui.CIRCLE` (property), `@zos/ui.FILL_RECT` (property), `@zos/ui.IMG` (property), `@zos/ui.KEYBOARD` (property), `hmUI.widget.CIRCLE` (property)
+- `ALTIMETER` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
+- `ALTITUDE` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `angle` — `@zos/ui.FILL_RECT` (property), `@zos/ui.IMG` (property), `@zos/ui.STROKE_RECT` (property), `hmUI.widget.FILL_RECT` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_POINTER` (property), `hmUI.widget.STROKE_RECT` (property)
 - `anim_complete_call` — `@zos/ui.IMG_ANIM` (property), `hmUI.widget.IMG_ANIM` (property)
 - `anim_complete_func` — `@zos/page.scrollTo` (property), `@zos/ui.widgetAnimations` (property)
@@ -2732,12 +2805,14 @@ Listed on their own because this is where a bare name stops being an answer.
 - `app` — `@zos/app.getPerformance` (property), `@zos/device.getDiskInfo` (property), `hmSetting.getDiskInfo` (property)
 - `appid` — `@zos/alarm.set` (property), `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property)
 - `appId` — `@zos/app.getPackageInfoById` (property), `@zos/fs.openSync` (property), `@zos/router.checkSystemApp` (property), `@zos/router.launchApp` (property), `@zos/router.setLaunchAppTimeout` (property)
+- `AQI` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `ARC` — `@zos/ui.ARC` (symbol), `@zos/ui.widget` (enum value), `hmUI.widget.ARC` (symbol)
 - `BaseApp` — `@zeppos/zml/base-app.BaseApp` (symbol), `@zeppos/zml/base/base-app.BaseApp` (symbol)
 - `BasePage` — `@zeppos/zml/base-page.BasePage` (symbol), `@zeppos/zml/base/base-page.BasePage` (symbol)
 - `BaseSideService` — `@zeppos/zml/base-side.BaseSideService` (symbol), `@zeppos/zml/base/base-side.BaseSideService` (symbol)
-- `BATTERY` — `@zos/ui.data_type` (enum value), `hmSensor.id` (enum value), `hmSensor.id.BATTERY` (symbol), `hmUI.data_type` (enum value)
-- `BODY_TEMP` — `hmSensor.id.BODY_TEMP` (symbol), `hmUI.data_type` (enum value)
+- `BATTERY` — `@zos/ui.data_type` (enum value), `hmSensor.id` (enum value), `hmSensor.id.BATTERY` (symbol), `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
+- `BIO_CHARGE` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
+- `BODY_TEMP` — `hmSensor.id.BODY_TEMP` (symbol), `hmUI.edit_type` (enum value)
 - `bold` — `ui.Text` (property), `ui.TextInput` (property)
 - `BOTTOM` — `@zos/ui.align` (enum value), `hmUI.align` (enum value)
 - `bounce` — `@zos/page.setScrollMode` (property), `@zos/ui.VIEW_CONTAINER` (property)
@@ -2746,6 +2821,7 @@ Listed on their own because this is where a bare name stops being an answer.
 - `build` — `@zos/global.AppWidget` (property), `@zos/global.DataWidget` (property), `@zos/global.Page` (property), `@zos/global.SecondaryWidget` (property)
 - `BUTTON` — `@zos/ui.BUTTON` (symbol), `@zos/ui.widget` (enum value), `hmUI.widget` (enum value), `hmUI.widget.BUTTON` (symbol)
 - `Buzzer` — `@zos/sensor.Buzzer` (symbol), `@zos/ui.Buzzer` (symbol)
+- `CAL` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `callback` — `@zos/app.requestPermission` (property), `@zos/interaction.onDigitalCrown` (property), `@zos/interaction.onGesture` (property), `@zos/interaction.onKey` (property), `@zos/interaction.onWristMotion` (property), `@zos/ui.removeEventListener` (property), `timer.createTimer` (property)
 - `cancel` — `@zos/alarm.cancel` (symbol), `@zos/ble/TransferFile.TransferFile` (property), `@zos/notification.cancel` (symbol)
 - `CENTER_H` — `@zos/ui.align` (enum value), `hmUI.align` (enum value)
@@ -2769,6 +2845,7 @@ Listed on their own because this is where a bare name stops being an answer.
 - `connectStatus` — `@zos/ble.connectStatus` (symbol), `hmBle.connectStatus` (symbol)
 - `content` — `@zos/interaction.createModal` (property), `@zos/interaction.showToast` (property), `@zos/notification.notify` (property), `@zos/ui.QRCODE` (property)
 - `count` — `@zos/page.setScrollMode` (property), `@zos/sensor.Weather` (property), `@zos/sensor.Weather` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.keyboard` (property), `@zos/utils.EventBus` (member), `hmSensor.id.WEATHER` (property), `hmSensor.id.WEATHER` (property)
+- `COUNT_DOWN` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `createChiper` — `@zos/crypto.AESCrypto` (member), `@zos/crypto.ECDSACrypto` (member)
 - `createConnect` — `@zos/ble.createConnect` (symbol), `hmBle.createConnect` (symbol)
 - `createWidget` — `@zos/ui.createWidget` (symbol), `hmUI.createWidget` (symbol)
@@ -2776,12 +2853,11 @@ Listed on their own because this is where a bare name stops being an answer.
 - `CYCLE_IMAGE_TEXT_LIST` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (symbol), `@zos/ui.widget` (enum value)
 - `CYCLE_LIST` — `@zos/ui.CYCLE_LIST` (symbol), `@zos/ui.widget` (enum value)
 - `cycleList` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.CYCLE_LIST` (property)
-- `data` — `@zos/app-access.getSportData` (property), `@zos/crypto.AESCrypto` (property), `@zos/crypto.AESCrypto` (property), `@zos/crypto.CRCCrypto` (property), `@zos/crypto.ECDSACrypto` (property), `@zos/crypto.ECDSACrypto` (property), `@zos/fs.writeFileSync` (property), `@zos/sensor.Weather` (property), `@zos/sensor.Weather` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `hmBle.createConnect` (property), `hmBle.send` (property), `hmSensor.id.WEATHER` (property), `hmSensor.id.WEATHER` (property)
+- `data` — `@zos/app-access.getSportData` (property), `@zos/ble/TransferFile.TransferFile` (property), `@zos/ble/TransferFile.TransferFile` (property), `@zos/crypto.AESCrypto` (property), `@zos/crypto.AESCrypto` (property), `@zos/crypto.CRCCrypto` (property), `@zos/crypto.ECDSACrypto` (property), `@zos/crypto.ECDSACrypto` (property), `@zos/fs.writeFileSync` (property), `@zos/sensor.Weather` (property), `@zos/sensor.Weather` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `hmBle.createConnect` (property), `hmBle.send` (property), `hmSensor.id.WEATHER` (property), `hmSensor.id.WEATHER` (property)
 - `data_array` — `@zos/ui.CANVAS` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.PICKER` (property), `@zos/ui.SCROLL_LIST` (property)
 - `data_count` — `@zos/ui.HISTOGRAM` (property), `@zos/ui.SCROLL_LIST` (property)
 - `data_size` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property)
 - `data_type` — `@zos/ui.data_type` (symbol), `hmUI.data_type` (symbol)
-- `date` — `@zos/ble/TransferFile.TransferFile` (property), `@zos/ble/TransferFile.TransferFile` (property), `hmUI.date` (symbol)
 - `DATE_FORMAT_DMY` — `@zos/settings.DATE_FORMAT_DMY` (symbol), `@zos/settings.getDateFormat` (enum value)
 - `DATE_FORMAT_MDY` — `@zos/settings.DATE_FORMAT_MDY` (symbol), `@zos/settings.getDateFormat` (enum value)
 - `DATE_FORMAT_YMD` — `@zos/settings.DATE_FORMAT_YMD` (symbol), `@zos/settings.getDateFormat` (enum value)
@@ -2798,12 +2874,13 @@ Listed on their own because this is where a bare name stops being an answer.
 - `DIALOG` — `@zos/ui.DIALOG` (symbol), `@zos/ui.widget` (enum value)
 - `direction` — `@zos/sensor.Geolocation` (property), `@zos/sensor.Geolocation` (property)
 - `disConnect` — `@zos/ble.disConnect` (symbol), `hmBle.disConnect` (symbol)
-- `DISTANCE` — `hmSensor.id.DISTANCE` (symbol), `hmUI.data_type` (enum value)
+- `DISTANCE` — `hmSensor.id.DISTANCE` (symbol), `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `DISTANCE_UNIT_IMPERIAL` — `@zos/settings.DISTANCE_UNIT_IMPERIAL` (symbol), `@zos/settings.getDistanceUnit` (enum value)
 - `DISTANCE_UNIT_METRIC` — `@zos/settings.DISTANCE_UNIT_METRIC` (symbol), `@zos/settings.getDistanceUnit` (enum value)
 - `done_icon` — `@zos/ui.PICKER` (property), `@zos/ui.TIME_PICKER` (property), `@zos/ui.TIME_PICKER` (property)
 - `duration` — `@zos/app-access.getSportData` (enum value), `@zos/ble.mstStartScan` (property), `@zos/display.getSettings` (property), `@zos/display.pauseDropWristScreenOff` (property), `@zos/display.pausePalmScreenOff` (property), `@zos/sensor.HeartRate` (property), `@zos/sensor.Vibrator` (property), `@zos/sensor.Workout` (property), `ui.Toast` (property)
 - `ELLIPSIS` — `@zos/ui.text_style` (enum value), `hmUI.text_style` (enum value)
+- `enable_scroll_bar` — `@zos/ui.LIST_VIEW` (property), `@zos/ui.SCROLL_LIST` (property)
 - `encoding` — `@zos/fs.readFileSync` (property), `@zos/fs.writeFileSync` (property)
 - `encrypt` — `@zos/crypto.AESCrypto` (member), `@zos/crypto.CRCCrypto` (member), `@zos/crypto.DigestCrypto` (member), `@zos/crypto.ECDSACrypto` (member)
 - `end` — `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.SCROLL_LIST` (property)
@@ -2824,11 +2901,12 @@ Listed on their own because this is where a bare name stops being an answer.
 - `FILL_RECT` — `@zos/ui.FILL_RECT` (symbol), `@zos/ui.widget` (enum value), `hmUI.widget.FILL_RECT` (symbol)
 - `fill_width` — `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.RADIO_GROUP` (property)
 - `flag` — `@zos/fs.openAssetsSync` (property), `@zos/fs.openSync` (property), `@zos/sensor.HeartRate` (property)
+- `FLOOR` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `font` — `@zos/ui.BUTTON` (property), `@zos/ui.TEXT` (property)
 - `font_size` — `@zos/ui.PICK_DATE` (property), `@zos/ui.PICKER` (property), `@zos/ui.TIME_PICKER` (property), `@zos/ui.TIME_PICKER` (property)
 - `forecastData` — `@zos/sensor.Weather` (property), `hmSensor.id.WEATHER` (property)
 - `format` — `@zos/sensor.Geolocation` (property), `@zos/sensor.Geolocation` (property)
-- `free` — `@zos/device.getDiskInfo` (property), `hmSetting.getDiskInfo` (property)
+- `free` — `@zos/device.getDataDiskInfo` (property), `@zos/device.getDiskInfo` (property), `hmSetting.getDiskInfo` (property)
 - `FREQ_MODE_HIGH` — `@zos/sensor.Accelerometer` (enum value), `@zos/sensor.Accelerometer` (enum value), `@zos/sensor.Compass` (enum value), `@zos/sensor.Compass` (enum value), `@zos/sensor.FREQ_MODE_HIGH` (symbol), `@zos/sensor.Gyroscope` (enum value), `@zos/sensor.Gyroscope` (enum value)
 - `FREQ_MODE_LOW` — `@zos/sensor.Accelerometer` (enum value), `@zos/sensor.Accelerometer` (enum value), `@zos/sensor.Compass` (enum value), `@zos/sensor.Compass` (enum value), `@zos/sensor.FREQ_MODE_LOW` (symbol), `@zos/sensor.Gyroscope` (enum value), `@zos/sensor.Gyroscope` (enum value)
 - `FREQ_MODE_NORMAL` — `@zos/sensor.Accelerometer` (enum value), `@zos/sensor.Accelerometer` (enum value), `@zos/sensor.Compass` (enum value), `@zos/sensor.Compass` (enum value), `@zos/sensor.FREQ_MODE_NORMAL` (symbol), `@zos/sensor.Gyroscope` (enum value), `@zos/sensor.Gyroscope` (enum value)
@@ -2870,15 +2948,16 @@ Listed on their own because this is where a bare name stops being an answer.
 - `globalData` — `@zos/global.App` (property), `@zos/global.getApp` (property)
 - `GRADKIENT_POLYLINE` — `@zos/ui.widget` (enum value), `hmUI.widget.GRADKIENT_POLYLINE` (symbol)
 - `GROUP` — `@zos/ui.GROUP` (symbol), `@zos/ui.widget` (enum value)
-- `h` — `@zos/ui.ARC` (property), `@zos/ui.BUTTON` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.FILL_RECT` (property), `@zos/ui.getAppWidgetSize` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GROUP` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.IMG` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.QRCODE` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.setAppWidgetSize` (property), `@zos/ui.setProperty` (property), `@zos/ui.SLIDE_SWITCH` (property), `@zos/ui.SPORT_DATA` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.TEXT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.setProperty` (property), `hmUI.widget.ARC` (property), `hmUI.widget.BUTTON` (property), `hmUI.widget.FILL_RECT` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_LEVEL` (property), `hmUI.widget.STROKE_RECT` (property), `hmUI.widget.TEXT` (property), `hmUI.widget.TEXT_IMG` (property)
+- `h` — `@zos/ui.ARC` (property), `@zos/ui.BUTTON` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.FILL_RECT` (property), `@zos/ui.getAppWidgetSize` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GROUP` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.IMG` (property), `@zos/ui.LIST_VIEW` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.QRCODE` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.setAppWidgetSize` (property), `@zos/ui.setProperty` (property), `@zos/ui.SLIDE_SWITCH` (property), `@zos/ui.SPORT_DATA` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.TEXT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.setProperty` (property), `hmUI.widget.ARC` (property), `hmUI.widget.BUTTON` (property), `hmUI.widget.FILL_RECT` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_LEVEL` (property), `hmUI.widget.STROKE_RECT` (property), `hmUI.widget.TEXT` (property), `hmUI.widget.TEXT_IMG` (property)
 - `h_space` — `@zos/ui.PAGE_INDICATOR` (property), `hmUI.widget.TEXT_IMG` (property)
 - `has` — `@zos/storage.ShareTypedStorage` (member), `@zos/storage.TypedStorage` (member)
-- `HEART` — `hmSensor.id.HEART` (symbol), `hmUI.data_type` (enum value)
+- `HEART` — `hmSensor.id.HEART` (symbol), `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `height` — `@zos/device.getDeviceInfo` (property), `@zos/page.setScrollMode` (property), `@zos/ui.getImageInfo` (property), `@zos/ui.getTextLayout` (property), `@zos/user.getProfile` (property), `hmSetting.getDeviceInfo` (property), `hmSetting.getUserData` (property), `ui.Image` (property)
 - `high` — `@zos/sensor.Weather` (property), `hmSensor.id.WEATHER` (property)
 - `HISTOGRAM` — `@zos/ui.HISTOGRAM` (symbol), `@zos/ui.widget` (enum value)
 - `horizontal` — `@zos/ui.PAGE_INDICATOR` (property), `ui.Toast` (property)
 - `hour` — `@zos/sensor.Weather` (property), `@zos/sensor.Weather` (property), `@zos/sensor.WorldClock` (property), `@zos/ui.PICK_DATE` (property), `hmSensor.id.TIME` (property), `hmSensor.id.WEATHER` (property), `hmSensor.id.WEATHER` (property), `hmSensor.id.WORLD_CLOCK` (property)
+- `HUMIDITY` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `id` — `@zos/alarm.cancel` (property), `@zos/ble.mstBuildProfile` (property), `@zos/sensor.Geolocation` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.KEYBOARD` (property), `hmSensor.id` (symbol)
 - `IDLE` — `@zos/media.Player` (property), `@zos/media.Recorder` (property)
 - `image` — `@zos/ui.CANVAS` (property), `@zos/ui.KEYBOARD` (property)
@@ -2896,13 +2975,16 @@ Listed on their own because this is where a bare name stops being an answer.
 - `initYear` — `@zos/ui.PICK_DATE` (property), `@zos/ui.TIME_PICKER` (property), `@zos/ui.TIME_PICKER` (property)
 - `inputType` — `@zos/ui.inputType` (symbol), `@zos/ui.keyboard` (property), `@zos/ui.SYSTEM_KEYBOARD` (property)
 - `isFocus` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property)
+- `isSuccess` — `@zos/device.getDataDiskInfo` (property), `@zos/device.getDataDiskInfo` (property)
 - `item_bg_color` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.SCROLL_LIST` (property)
-- `item_click_func` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.SCROLL_LIST` (property)
+- `item_click_func` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.LIST_VIEW` (property), `@zos/ui.SCROLL_LIST` (property)
+- `item_drag_max_distance` — `@zos/ui.LIST_VIEW` (property), `@zos/ui.SCROLL_LIST` (property)
+- `item_enable_horizon_drag` — `@zos/ui.LIST_VIEW` (property), `@zos/ui.SCROLL_LIST` (property)
 - `item_focus_change_func` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.SCROLL_LIST` (property)
 - `item_height` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.SCROLL_LIST` (property)
 - `item_image_x` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property)
 - `item_image_y` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property)
-- `item_space` — `@zos/ui.HISTOGRAM` (property), `@zos/ui.SCROLL_LIST` (property)
+- `item_space` — `@zos/ui.HISTOGRAM` (property), `@zos/ui.LIST_VIEW` (property), `@zos/ui.SCROLL_LIST` (property)
 - `item_text_color` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property)
 - `item_text_size` — `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property)
 - `key` — `@zos/ui.getProperty` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `hmFS.SysProSetBool` (property), `hmFS.SysProSetChars` (property), `hmFS.SysProSetDouble` (property), `hmFS.SysProSetInt` (property), `hmFS.SysProSetInt64` (property), `hmUI.getProperty` (property)
@@ -2942,6 +3024,7 @@ Listed on their own because this is where a bare name stops being an answer.
 - `modules` — `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property)
 - `month` — `@zos/ui.PICK_DATE` (property), `hmSensor.id.TIME` (property)
 - `MONTH` — `@zos/ui.TIME_PICKER` (property), `hmUI.date` (enum value)
+- `MOON` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `mtime` — `hmFS.stat` (property), `hmFS.stat_asset` (property)
 - `music` — `@zos/device.getDiskInfo` (property), `hmSetting.getDiskInfo` (property)
 - `nb_valid_satellite` — `@zos/sensor.Geolocation` (property), `@zos/sensor.Geolocation` (property)
@@ -2972,6 +3055,9 @@ Listed on their own because this is where a bare name stops being an answer.
 - `option` — `@zos/ui.createWidget` (property), `hmUI.createWidget` (property), `timer.createTimer` (property)
 - `options` — `@zos/fs.openSync` (property), `@zos/fs.readFileSync` (property), `@zos/fs.readSync` (property), `@zos/fs.writeFileSync` (property), `@zos/fs.writeSync` (property), `@zos/page.setScrollMode` (property), `@zos/ui.getTextLayout` (property), `@zos/ui.openInspector` (property), `ui.Select` (property)
 - `pading` — `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property)
+- `PAI` — `hmSensor.id.PAI` (symbol), `hmUI.edit_type` (enum value)
+- `PAI_DAILY` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
+- `PAI_WEEKLY` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `param` — `@zos/alarm.set` (property), `@zos/app-service.start` (property), `@zos/notification.notify` (property)
 - `params` — `@zos/ble/TransferFile.TransferFile` (property), `@zos/router.launchApp` (property), `@zos/router.push` (property), `@zos/router.replace` (property), `@zos/router.setLaunchAppTimeout` (property)
 - `path` — `@zos/fs.mkdirSync` (property), `@zos/fs.openAssetsSync` (property), `@zos/fs.openSync` (property), `@zos/fs.readdirSync` (property), `@zos/fs.readFileSync` (property), `@zos/fs.rmSync` (property), `@zos/fs.statAssetsSync` (property), `@zos/fs.statSync` (property), `@zos/fs.writeFileSync` (property)
@@ -2985,7 +3071,7 @@ Listed on their own because this is where a bare name stops being an answer.
 - `PLAY` — `@zos/media.Player` (property), `@zos/media.Player` (property)
 - `pos` — `hmFS.read` (property), `hmFS.write` (property)
 - `pos_x` — `@zos/ui.FILL_RECT` (property), `@zos/ui.IMG` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.widget.IMG` (property)
-- `pos_y` — `@zos/ui.FILL_RECT` (property), `@zos/ui.IMG` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.widget.IMG` (property)
+- `pos_y` — `@zos/ui.FILL_RECT` (property), `@zos/ui.IMG` (property), `@zos/ui.LIST_VIEW` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.widget.IMG` (property)
 - `position` — `@zos/fs.readSync` (property), `@zos/fs.writeSync` (property), `hmFS.seek` (property)
 - `PREPARING` — `@zos/media.Player` (property), `@zos/media.Recorder` (property)
 - `press_color` — `@zos/ui.BUTTON` (property), `hmUI.widget.BUTTON` (property)
@@ -3059,14 +3145,15 @@ Listed on their own because this is where a bare name stops being an answer.
 - `show` — `@zos/interaction.createModal` (property), `@zos/interaction.createModal` (property), `@zos/ui.createDialog` (property), `@zos/ui.KEYBOARD` (property)
 - `SHOW` — `@zos/ui.DIALOG` (property), `@zos/ui.prop` (enum value)
 - `size` — `@zos/fs.statAssetsSync` (property), `@zos/fs.statSync` (property), `hmBle.createConnect` (property), `hmBle.send` (property), `hmFS.stat` (property), `hmFS.stat_asset` (property)
-- `SLEEP` — `hmSensor.id.SLEEP` (symbol), `hmUI.data_type` (enum value)
+- `SLEEP` — `hmSensor.id.SLEEP` (symbol), `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `SLIDE_SWITCH` — `@zos/ui.SLIDE_SWITCH` (symbol), `@zos/ui.widget` (enum value)
+- `snap_type` — `@zos/ui.LIST_VIEW` (property), `@zos/ui.SCROLL_LIST` (property)
 - `space` — `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property)
 - `speed` — `@zos/app-access.getSportData` (enum value), `@zos/display.getSettings` (property)
-- `SPO2` — `hmSensor.id.SPO2` (symbol), `hmUI.data_type` (enum value)
+- `SPO2` — `hmSensor.id.SPO2` (symbol), `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `SPORT_DATA` — `@zos/ui.SPORT_DATA` (symbol), `@zos/ui.widget` (enum value)
 - `src` — `@zos/interaction.createModal` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.IMG` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_POINTER` (property), `ui.Image` (property)
-- `STAND` — `hmSensor.id.STAND` (symbol), `hmUI.data_type` (enum value)
+- `STAND` — `hmSensor.id.STAND` (symbol), `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `start` — `@zos/app-service.start` (symbol), `@zos/crypto.DigestCrypto` (member), `@zos/media.Player` (member), `@zos/media.Recorder` (member), `@zos/sensor.Accelerometer` (member), `@zos/sensor.BloodOxygen` (member), `@zos/sensor.Buzzer` (member), `@zos/sensor.Compass` (member), `@zos/sensor.Geolocation` (member), `@zos/sensor.Gyroscope` (member), `@zos/sensor.Sleep` (property), `@zos/sensor.Sleep` (property), `@zos/sensor.SystemSounds` (member), `@zos/sensor.Vibrator` (member), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.SCROLL_LIST` (property), `hmSensor.id.SLEEP` (property)
 - `START` — `@zos/media.Recorder` (property), `@zos/ui.anim_status` (enum value), `hmUI.anim_status` (enum value)
 - `start_angle` — `@zos/ui.ARC` (property), `@zos/ui.CANVAS` (property), `@zos/ui.TEXT` (property), `hmUI.widget.ARC` (property), `hmUI.widget.ARC_PROGRESS` (property), `hmUI.widget.IMG_POINTER` (property)
@@ -3077,15 +3164,18 @@ Listed on their own because this is where a bare name stops being an answer.
 - `statSync` — `@zos/fs.statSync` (symbol), `@zos/share-storage.FileSystem` (member)
 - `status` — `@zos/display.getSettings` (property), `hmBle.addListener` (property)
 - `step` — `@zos/ui.IMG_ANIM` (property), `hmUI.widget.IMG_ANIM` (property), `ui.Slider` (property)
-- `STEP` — `hmSensor.id.STEP` (symbol), `hmUI.data_type` (enum value)
+- `STEP` — `hmSensor.id.STEP` (symbol), `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `stop` — `@zos/app-service.stop` (symbol), `@zos/media.Player` (member), `@zos/media.Recorder` (member), `@zos/sensor.Accelerometer` (member), `@zos/sensor.BloodOxygen` (member), `@zos/sensor.Buzzer` (member), `@zos/sensor.Compass` (member), `@zos/sensor.Geolocation` (member), `@zos/sensor.Gyroscope` (member), `@zos/sensor.Sleep` (property), `@zos/sensor.Sleep` (property), `@zos/sensor.SystemSounds` (member), `@zos/sensor.Vibrator` (member), `hmSensor.id.SLEEP` (property)
 - `STOP` — `@zos/media.Player` (property), `@zos/media.Recorder` (property), `@zos/ui.anim_status` (enum value), `hmUI.anim_status` (enum value)
+- `STOP_WATCH` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `stopTimer` — `@zos/timer.stopTimer` (symbol), `timer.stopTimer` (symbol)
 - `stress` — `@zos/sensor.Stress` (property), `@zos/sensor.Stress` (property)
-- `STRESS` — `hmSensor.id.STRESS` (symbol), `hmUI.data_type` (enum value)
+- `STRESS` — `hmSensor.id.STRESS` (symbol), `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `STROKE_RECT` — `@zos/ui.STROKE_RECT` (symbol), `@zos/ui.widget` (enum value), `hmUI.widget.STROKE_RECT` (symbol)
 - `style` — `@zos/display.getSettings` (property), `@zos/ui.TIME_PICKER` (property), `@zos/ui.TIME_PICKER` (property), `@zos/ui.updateLayoutStyle` (property), `ui.Button` (property), `ui.Image` (property), `ui.Section` (property), `ui.Text` (property), `ui.View` (property)
 - `subtitle` — `@zos/interaction.createModal` (property), `@zos/ui.PICKER` (property)
+- `SUN_RISE` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
+- `SUN_SET` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `sunrise` — `@zos/sensor.Weather` (property), `hmSensor.id.WEATHER` (property)
 - `sunset` — `@zos/sensor.Weather` (property), `hmSensor.id.WEATHER` (property)
 - `system` — `@zos/app.getPerformance` (property), `@zos/device.getDiskInfo` (property), `hmSetting.getDiskInfo` (property)
@@ -3148,7 +3238,7 @@ Listed on their own because this is where a bare name stops being an answer.
 - `timeZoneMinute` — `@zos/sensor.WorldClock` (property), `hmSensor.id.WORLD_CLOCK` (property)
 - `title` — `@zos/interaction.createModal` (property), `@zos/notification.notify` (property), `@zos/ui.createDialog` (property), `@zos/ui.PICKER` (property), `@zos/ui.TIME_PICKER` (property), `@zos/ui.TIME_PICKER` (property), `@zos/ui.updateStatusBarTitle` (property), `hmSensor.id.MUSIC` (property), `ui.Auth` (property), `ui.Section` (property), `ui.Select` (property)
 - `TOP` — `@zos/ui.align` (enum value), `hmUI.align` (enum value)
-- `total` — `@zos/app.getPerformance` (property), `@zos/device.getDiskInfo` (property), `hmSetting.getDiskInfo` (property)
+- `total` — `@zos/app.getPerformance` (property), `@zos/device.getDataDiskInfo` (property), `@zos/device.getDiskInfo` (property), `hmSetting.getDiskInfo` (property)
 - `type` — `@zos/app-access.getSportData` (property), `@zos/ble/TransferFile.TransferFile` (property), `@zos/ble/TransferFile.TransferFile` (property), `@zos/interaction.createModal` (property), `@zos/interaction.onWristMotion` (property), `@zos/page.setScrollMode` (property), `@zos/sensor.Vibrator` (property), `@zos/sensor.Workout` (property), `@zos/ui.TIME_PICKER` (property), `@zos/ui.TIME_PICKER` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.widget.IMG_POINTER` (property), `hmUI.widget.TEXT_IMG` (property)
 - `type_id` — `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property)
 - `TypedStorage` — `@zos/share-storage.TypedStorage` (symbol), `@zos/storage.TypedStorage` (symbol)
@@ -3159,17 +3249,23 @@ Listed on their own because this is where a bare name stops being an answer.
 - `UPDATE_DATA` — `@zos/ui.PICKER` (property), `@zos/ui.prop` (enum value)
 - `url` — `@zos/alarm.set` (property), `@zos/router.launchApp` (property), `@zos/router.push` (property), `@zos/router.replace` (property), `@zos/router.setLaunchAppTimeout` (property)
 - `use_color` — `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.RADIO_GROUP` (property)
-- `used` — `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property)
+- `used` — `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property), `@zos/app.getPerformance` (property), `@zos/device.getDataDiskInfo` (property)
 - `utc` — `@zos/router.setLaunchAppTimeout` (property), `hmSensor.id.TIME` (property)
 - `uuid` — `@zos/ble.mstBuildProfile` (property), `@zos/ble.mstBuildProfile` (property), `@zos/ble.mstBuildProfile` (property), `@zos/ble.mstStartScan` (property), `@zos/device.getDeviceInfo` (property)
+- `UVI` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `val` — `@zos/sensor.HeartRate` (property), `@zos/ui.setProperty` (property), `hmFS.SysProSetBool` (property), `hmFS.SysProSetChars` (property), `hmFS.SysProSetDouble` (property), `hmFS.SysProSetInt` (property), `hmFS.SysProSetInt64` (property), `hmUI.setProperty` (property)
 - `value` — `@zos/sensor.BloodOxygen` (property), `@zos/sensor.Stress` (property), `@zos/ui.KEYBOARD` (property), `ui.Select` (property), `ui.Select` (property), `ui.Slider` (property), `ui.TextInput` (property), `ui.Toggle` (property)
 - `VIEW_CONTAINER` — `@zos/ui.VIEW_CONTAINER` (symbol), `@zos/ui.widget` (enum value)
 - `VIRTUAL_CONTAINER` — `@zos/ui.VIRTUAL_CONTAINER` (symbol), `@zos/ui.widget` (enum value)
 - `visible` — `@zos/ui.setStatusBarVisible` (property), `ui.Toast` (property)
 - `VISIBLE` — `@zos/ui.prop` (enum value), `@zos/ui.setProperty` (property), `hmUI.setProperty` (property)
-- `w` — `@zos/ui.ARC` (property), `@zos/ui.BUTTON` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.FILL_RECT` (property), `@zos/ui.getAppWidgetSize` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GROUP` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.IMG` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.PICK_DATE` (property), `@zos/ui.QRCODE` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.setProperty` (property), `@zos/ui.SLIDE_SWITCH` (property), `@zos/ui.SPORT_DATA` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.TEXT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.setProperty` (property), `hmUI.widget.ARC` (property), `hmUI.widget.BUTTON` (property), `hmUI.widget.FILL_RECT` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_LEVEL` (property), `hmUI.widget.STROKE_RECT` (property), `hmUI.widget.TEXT` (property), `hmUI.widget.TEXT_IMG` (property)
+- `w` — `@zos/ui.ARC` (property), `@zos/ui.BUTTON` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.FILL_RECT` (property), `@zos/ui.getAppWidgetSize` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GROUP` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.IMG` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.LIST_VIEW` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.PICK_DATE` (property), `@zos/ui.QRCODE` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.setProperty` (property), `@zos/ui.SLIDE_SWITCH` (property), `@zos/ui.SPORT_DATA` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.TEXT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.setProperty` (property), `hmUI.widget.ARC` (property), `hmUI.widget.BUTTON` (property), `hmUI.widget.FILL_RECT` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_LEVEL` (property), `hmUI.widget.STROKE_RECT` (property), `hmUI.widget.TEXT` (property), `hmUI.widget.TEXT_IMG` (property)
 - `watchface` — `@zos/device.getDiskInfo` (property), `hmSetting.getDiskInfo` (property)
+- `WEATHER` — `hmSensor.id.WEATHER` (symbol), `hmUI.edit_type` (enum value)
+- `WEATHER_CURRENT` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
+- `WEATHER_HIGH` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
+- `WEATHER_LOW` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
+- `WEEK` — `hmUI.date` (enum value), `hmUI.edit_type` (enum value)
 - `WEEK_FRI` — `@zos/alarm.set` (enum value), `@zos/alarm.WEEK_FRI` (symbol)
 - `WEEK_MON` — `@zos/alarm.set` (enum value), `@zos/alarm.WEEK_MON` (symbol)
 - `WEEK_SAT` — `@zos/alarm.set` (enum value), `@zos/alarm.WEEK_SAT` (symbol)
@@ -3185,13 +3281,14 @@ Listed on their own because this is where a bare name stops being an answer.
 - `widget` — `@zos/ui.createWidget` (property), `@zos/ui.widget` (symbol), `hmUI.createWidget` (property), `hmUI.widget` (symbol)
 - `widgetId` — `@zos/ui.createWidget` (property), `hmUI.createWidget` (property)
 - `width` — `@zos/device.getDeviceInfo` (property), `@zos/page.setScrollMode` (property), `@zos/ui.getImageInfo` (property), `@zos/ui.getTextLayout` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `hmSetting.getDeviceInfo` (property), `ui.Image` (property)
+- `WIND` — `hmUI.data_type` (enum value), `hmUI.edit_type` (enum value)
 - `WRIST_MOTION_FLIP` — `@zos/interaction.onWristMotion` (enum value), `@zos/interaction.WRIST_MOTION_FLIP` (symbol)
 - `WRIST_MOTION_LIFT` — `@zos/interaction.onWristMotion` (enum value), `@zos/interaction.WRIST_MOTION_LIFT` (symbol)
 - `WRIST_MOTION_LOWER` — `@zos/interaction.onWristMotion` (enum value), `@zos/interaction.WRIST_MOTION_LOWER` (symbol)
-- `x` — `@zos/sensor.Accelerometer` (property), `@zos/sensor.Gyroscope` (property), `@zos/ui.ARC` (property), `@zos/ui.BUTTON` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.FILL_RECT` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GROUP` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.IMG` (property), `@zos/ui.IMG_ANIM` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.PICK_DATE` (property), `@zos/ui.QRCODE` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.setProperty` (property), `@zos/ui.SLIDE_SWITCH` (property), `@zos/ui.SPORT_DATA` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.TEXT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.setProperty` (property), `hmUI.widget.ARC` (property), `hmUI.widget.BUTTON` (property), `hmUI.widget.FILL_RECT` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_ANIM` (property), `hmUI.widget.IMG_LEVEL` (property), `hmUI.widget.IMG_POINTER` (property), `hmUI.widget.IMG_PROGRESS` (property), `hmUI.widget.STROKE_RECT` (property), `hmUI.widget.TEXT` (property), `hmUI.widget.TEXT_IMG` (property)
+- `x` — `@zos/sensor.Accelerometer` (property), `@zos/sensor.Gyroscope` (property), `@zos/ui.ARC` (property), `@zos/ui.BUTTON` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.FILL_RECT` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GROUP` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.IMG` (property), `@zos/ui.IMG_ANIM` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.LIST_VIEW` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.PICK_DATE` (property), `@zos/ui.QRCODE` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.setProperty` (property), `@zos/ui.SLIDE_SWITCH` (property), `@zos/ui.SPORT_DATA` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.TEXT` (property), `@zos/ui.TEXT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.setProperty` (property), `hmUI.widget.ARC` (property), `hmUI.widget.BUTTON` (property), `hmUI.widget.FILL_RECT` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_ANIM` (property), `hmUI.widget.IMG_LEVEL` (property), `hmUI.widget.IMG_POINTER` (property), `hmUI.widget.IMG_PROGRESS` (property), `hmUI.widget.STROKE_RECT` (property), `hmUI.widget.TEXT` (property), `hmUI.widget.TEXT_IMG` (property)
 - `x1` — `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property)
 - `x2` — `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property)
-- `y` — `@zos/page.scrollTo` (property), `@zos/sensor.Accelerometer` (property), `@zos/sensor.Gyroscope` (property), `@zos/ui.ARC` (property), `@zos/ui.BUTTON` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.FILL_RECT` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GROUP` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.IMG` (property), `@zos/ui.IMG_ANIM` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.PICK_DATE` (property), `@zos/ui.QRCODE` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.setProperty` (property), `@zos/ui.SLIDE_SWITCH` (property), `@zos/ui.SPORT_DATA` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.TEXT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.setProperty` (property), `hmUI.widget.ARC` (property), `hmUI.widget.BUTTON` (property), `hmUI.widget.FILL_RECT` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_ANIM` (property), `hmUI.widget.IMG_LEVEL` (property), `hmUI.widget.IMG_POINTER` (property), `hmUI.widget.IMG_PROGRESS` (property), `hmUI.widget.STROKE_RECT` (property), `hmUI.widget.TEXT` (property), `hmUI.widget.TEXT_IMG` (property)
+- `y` — `@zos/page.scrollTo` (property), `@zos/sensor.Accelerometer` (property), `@zos/sensor.Gyroscope` (property), `@zos/ui.ARC` (property), `@zos/ui.BUTTON` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CHECKBOX_GROUP` (property), `@zos/ui.CYCLE_IMAGE_TEXT_LIST` (property), `@zos/ui.CYCLE_LIST` (property), `@zos/ui.FILL_RECT` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GRADIENT_POLYLINE` (property), `@zos/ui.GROUP` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.HISTOGRAM` (property), `@zos/ui.IMG` (property), `@zos/ui.IMG_ANIM` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.KEYBOARD` (property), `@zos/ui.LIST_VIEW` (property), `@zos/ui.PAGE_INDICATOR` (property), `@zos/ui.PICK_DATE` (property), `@zos/ui.QRCODE` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.RADIO_GROUP` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.SCROLL_LIST` (property), `@zos/ui.setProperty` (property), `@zos/ui.SLIDE_SWITCH` (property), `@zos/ui.SPORT_DATA` (property), `@zos/ui.STROKE_RECT` (property), `@zos/ui.TEXT` (property), `@zos/ui.TEXT` (property), `@zos/ui.VIEW_CONTAINER` (property), `hmUI.setProperty` (property), `hmUI.widget.ARC` (property), `hmUI.widget.BUTTON` (property), `hmUI.widget.FILL_RECT` (property), `hmUI.widget.IMG` (property), `hmUI.widget.IMG_ANIM` (property), `hmUI.widget.IMG_LEVEL` (property), `hmUI.widget.IMG_POINTER` (property), `hmUI.widget.IMG_PROGRESS` (property), `hmUI.widget.STROKE_RECT` (property), `hmUI.widget.TEXT` (property), `hmUI.widget.TEXT_IMG` (property)
 - `y1` — `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property)
 - `y2` — `@zos/ui.CANVAS` (property), `@zos/ui.CANVAS` (property)
 - `year` — `@zos/ui.PICK_DATE` (property), `hmSensor.id.TIME` (property)

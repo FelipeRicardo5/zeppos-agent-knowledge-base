@@ -33,7 +33,7 @@ getInbox(): Inbox
 
 | Property | Type | Required | Default | Min API_LEVEL | Description |
 | --- | --- | --- | --- | --- | --- |
-| `getNextFile` | `() =&#62; FileObject` | not stated | — | >= 3 | Return FileObject to receive the file object |
+| `getNextFile` | `() =&#62; FileObject&#124;undefined` | not stated | — | >= 3 | Return FileObject to receive the file object |
 | `on` | `(eventName: InboxEventName, callback: () =&#62; void) =&#62; void` | not stated | — | >= 3 | Listening event, event name reference InboxEventName |
 
 **FileObject**
@@ -54,7 +54,7 @@ getInbox(): Inbox
 | Property | Type | Required | Default | Min API_LEVEL | Description |
 | --- | --- | --- | --- | --- | --- |
 | `type` | `'readyStateChanged'` | not stated | — | >= 3 | Event type, value is  readyStateChanged string |
-| `date` | `ChangeEventData` | not stated | — | >= 3 | Event data object, see ChangeEventData for type |
+| `data` | `ChangeEventData` | not stated | — | >= 3 | Event data object, see ChangeEventData for type |
 | `timestamp` | `number` | not stated | — | >= 3 | UTC timestamp of the event, in milliseconds |
 
 **ChangeEventData**
@@ -68,7 +68,7 @@ getInbox(): Inbox
 | Property | Type | Required | Default | Min API_LEVEL | Description |
 | --- | --- | --- | --- | --- | --- |
 | `type` | `'progress'` | not stated | — | >= 3 | Event type, value is progress string |
-| `date` | `ProgressEventData` | not stated | — | >= 3 | Event data object, see ProgressEventData for type |
+| `data` | `ProgressEventData` | not stated | — | >= 3 | Event data object, see ProgressEventData for type |
 | `timestamp` | `number` | not stated | — | >= 3 | UTC timestamp at the time of the event |
 
 **ProgressEventData**
